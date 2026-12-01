@@ -1,0 +1,26 @@
+id,type,amount,category,date,description
+1600965b4dd54cd9a0db083088f7aa8c,Income,5200.0,Salary,2026-11-29,Monthly salary
+14996cffdb674b0d96c74dab661945b8,Expense,1450.0,Housing,2026-11-28,Monthly rent
+ba3ecbe463554825806c1ec91ce30f6e,Expense,86.4,Groceries,2026-11-30,Weekly groceries
+9d73869cacd24167b34e5c13d256738e,Expense,32.5,Dining,2026-11-27,Lunch with friends
+bd81d99427dd4f57a93c6b1c024e2da8,Expense,48.0,Transport,2026-11-25,Fuel and parking
+c00e9db5c5e14deba3d88b206fb6dfc7,Income,420.0,Freelance,2026-11-19,Website design project
+6942682d075f45f8a5dec99aef23fc43,Expense,112.75,Utilities,2026-11-14,Electricity and internet
+e2ca4de93ad240cb957de10b9a66945f,Expense,64.2,Health,2026-11-07,Pharmacy
+e6ea40a9dd1f407cab0a32b0c404fe08,Expense,129.99,Shopping,2026-10-24,Everyday essentials
+5a603bba58ba485cb1d129d75ffe20fc,Income,5200.0,Salary,2026-10-28,Monthly salary
+5fbd951375b1486cbd180543538ed2a7,Expense,1450.0,Housing,2026-10-27,Monthly rent
+038f48306e20419a91cea8d8494ea95b,Expense,73.8,Groceries,2026-10-20,Weekly groceries
+b4cb45833bb64b5ca077837da85df0ea,Expense,28.0,Entertainment,2026-10-09,Movie tickets
+f7a08098a4db4727825e121e3938e07b,Income,310.0,Freelance,2026-09-24,Editing project
+083440b76fb14c5cb5040946215f82e0,Expense,1450.0,Housing,2026-09-27,Monthly rent
+cfce404b95a848b9823032e5cafbe404,Expense,95.35,Groceries,2026-09-19,Weekly groceries
+5c70e8921e294798ba8dde404ddc8f5f,Income,5200.0,Salary,2026-09-26,Monthly salary
+7978f8171117496aa54028eafed8e57b,Expense,56.0,Transport,2026-09-01,Transit pass
+a3c5e95e9895434fa92eea918c7b700a,Expense,1450.0,Housing,2026-08-27,Monthly rent
+39d3e5f645c94cd8bcad35676737875d,Income,5200.0,Salary,2026-08-25,Monthly salary
+f1852af1080f4d3e926978c894d3699d,Expense,91.25,Groceries,2026-08-18,Weekly groceries
+ff35e241629d4ce9a51f843e539726cd,Expense,68.0,Dining,2026-08-02,Dinner out
+2c5bd7aef412461b8c220e903ea8d927,Expense,25.0,Groceries,2026-12-01,—
+d57a98fd42a1416286718d314ec77b30,Expense,5000.0,Dining,2026-12-01,—
+4ac88ed91f674730aaf91d934c197019,Income,100000.0,Salary,2026-12-01,—
